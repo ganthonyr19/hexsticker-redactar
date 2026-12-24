@@ -8,7 +8,6 @@ español + estadística en un solo símbolo.
 ## Archivos
 
 - `sticker.R`: script que genera el sticker. Cambia `paleta` a `"grafito"` o `"granate"`.
-- `logo-grafito.png`: grafito y menta.
 - `logo-granate.png`: granate y dorado.
 - `fuentes/`: Playfair Display (licencia SIL Open Font License, en `fuentes/OFL-PlayfairDisplay.txt`).
 
